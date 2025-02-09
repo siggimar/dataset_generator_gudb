@@ -14,3 +14,5 @@ This additionally required a quick'n dirty parser for the SOSI fileformat.
 
 ## output
 The output from this package are .json files with total sounding segments, combined with labels from grain sise analysis and fall cone tests.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14840971.svg)](https://doi.org/10.5281/zenodo.14840971)
