@@ -1,5 +1,5 @@
 # dataset_generator_gudb
-Scripts used to generate training data from copy of GUDB
+Scripts used to generate training data from copy of GUDB used to create classification and sensitivity screening models for the total sounding method.
 
 ## training set generator
 The training datasets are generated as .json files for a desired depth interval of the penetration test.
