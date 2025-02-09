@@ -1,0 +1,3 @@
+Ønskes mer informasjon om N1000 Kartdata finnes dette på www.geonorge.no. Her ligger blant annet: generell informasjon om datasettet, produktspesifikasjon, produktark og mulighet for nedlasting av datasettet.
+Direktelink til N1000 Kartdata: https://kartkatalog.geonorge.no/metadata/kartverket/n1000-kartdata/aee42bb6-d0e9-4d70-86fe-6ea76c381055
+
